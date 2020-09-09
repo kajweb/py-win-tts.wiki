@@ -1,7 +1,6 @@
 # py-win-tts
 
-English　[中文文档](README_CN.md)
-
+English　[中文文档](https://github.com/kajweb/py-win-tts/blob/master/README_CN.md)
 
 
 > Speech synthesis system based on SAPI.SpVoic
@@ -13,7 +12,7 @@ English　[中文文档](README_CN.md)
 ## Requirement
 
 - windows 7、windows 8、windows 10
-- ^Microsoft Speech SDK 5.1 And Above
+- Microsoft Speech SDK 5.1 And Above
 - Python3
 
 
