@@ -11,6 +11,8 @@
 ### FAQ
 * [FAQ](https://github.com/kajweb/py-win-tts/wiki/FAQ)
 
+---
+
 ## 开始
 ### 安装与用法
 * [首页](https://github.com/kajweb/py-win-tts/wiki/首页)
