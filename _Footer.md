@@ -1,0 +1,1 @@
+[README](https://github.com/kajweb/py-win-tts/blob/master/README.md) - [Wiki](https://github.com/kajweb/py-win-tts/wiki) - [FAQ](https://github.com/kajweb/py-win-tts/wiki/en/FAQ) - [Issues](https://github.com/kajweb/py-win-tts/issues) - [Sponsor/Donate](https://i.loli.net/2020/02/06/lcSywCLVKPTsFU4.jpg)
