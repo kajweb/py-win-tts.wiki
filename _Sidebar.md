@@ -1,4 +1,4 @@
-## Getting Started（English）
+## Getting Started
 ### Installation And Usage
 * [HOME](https://github.com/kajweb/py-win-tts/en/wiki)
 * [Installation](https://github.com/kajweb/py-win-tts/wiki/en/Installation)
@@ -11,7 +11,7 @@
 ### FAQ
 * [FAQ](https://github.com/kajweb/py-win-tts/wiki/en/FAQ)
 
-## 开始（中文）
+## 开始
 ### 安装与用法
 * [首页](https://github.com/kajweb/py-win-tts/wiki/cn/首页)
 * [安装](https://github.com/kajweb/py-win-tts/wiki/cn/Installation)
